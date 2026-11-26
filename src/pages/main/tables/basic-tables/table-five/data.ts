@@ -1,0 +1,60 @@
+import type { AnalyticsOrder } from "./types";
+
+export const recentOrdersData: AnalyticsOrder[] = [
+  {
+    id: 1,
+    name: "TailGrids",
+    category: "Kits UI",
+    country: "/images/flag/usa.png",
+    cr: "Dashboard",
+    value: "12,499",
+  },
+  {
+    id: 2,
+    name: "GrayGrids",
+    category: "Plantillas",
+    country: "/images/flag/yemen.png",
+    cr: "Dashboard",
+    value: "5498",
+  },
+  {
+    id: 3,
+    name: "Uideck",
+    category: "Plantillas",
+    country: "/images/flag/sudan.png",
+    cr: "Dashboard",
+    value: "4621",
+  },
+  {
+    id: 4,
+    name: "FormBold",
+    category: "SaaS",
+    country: "/images/flag/bangladesh.png",
+    cr: "Dashboard",
+    value: "13843",
+  },
+  {
+    id: 5,
+    name: "NextAdmin",
+    category: "Plantillas",
+    country: "/images/flag/switzerland.png",
+    cr: "Dashboard",
+    value: "7523",
+  },
+  {
+    id: 6,
+    name: "Constructor de formularios",
+    category: "Plantillas",
+    country: "/images/flag/norway.png",
+    cr: "Dashboard",
+    value: "1,377",
+  },
+  {
+    id: 7,
+    name: "AyroUI",
+    category: "Plantillas",
+    country: "/images/flag/france.png",
+    cr: "Dashboard",
+    value: "599,00",
+  },
+];
